@@ -1,7 +1,13 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './App.css'
 
 function App() {
+  const [dark, setDark] = useState(false)
+
+  useEffect(() => {
+    document.body.classList.toggle('dark', dark)
+  }, [dark])
+
   const [todos, setTodos] = useState([
     { id: 1, text: 'Build a todo app', completed: true },
     { id: 2, text: 'Learn React', completed: false },
@@ -38,6 +44,9 @@ function App() {
 
   return (
     <div className="app">
+      <button className="theme-toggle" onClick={() => setDark(d => !d)}>
+        {dark ? '☀ Light' : '☾ Dark'}
+      </button>
       <h1>todos</h1>
 
       <div className="card">
