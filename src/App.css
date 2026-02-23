@@ -1,0 +1,166 @@
+.app {
+  width: 100%;
+  max-width: 520px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 200;
+  color: #c084fc;
+  letter-spacing: -1px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  overflow: hidden;
+}
+
+/* Input row */
+.input-row {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 18px 20px;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #333;
+}
+
+.input-row input::placeholder {
+  color: #bbb;
+}
+
+.add-btn {
+  padding: 0 24px;
+  background: #c084fc;
+  color: white;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.add-btn:hover {
+  background: #a855f7;
+}
+
+/* Todo list */
+.todo-list {
+  list-style: none;
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #f5f5f5;
+  transition: background 0.1s;
+}
+
+.todo-list li:hover {
+  background: #fafafa;
+}
+
+.todo-list li input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #c084fc;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.todo-list li span {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.todo-list li.completed span {
+  text-decoration: line-through;
+  color: #bbb;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ddd;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 4px;
+  line-height: 1;
+  transition: color 0.15s;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  color: #f87171;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  font-size: 0.82rem;
+  color: #aaa;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filters {
+  display: flex;
+  gap: 4px;
+}
+
+.filters button {
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 3px 10px;
+  cursor: pointer;
+  color: #888;
+  font-size: 0.82rem;
+  transition: all 0.15s;
+}
+
+.filters button:hover {
+  border-color: #ddd;
+}
+
+.filters button.active {
+  border-color: #c084fc;
+  color: #c084fc;
+}
+
+.clear-btn {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 0.82rem;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.15s;
+}
+
+.clear-btn:hover:not(:disabled) {
+  color: #f87171;
+}
+
+.clear-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
